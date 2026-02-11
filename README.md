@@ -4,7 +4,7 @@ nsive Python Cheatsheet
 </sup>
 
 ![Monty Python](web/image_888.jpeg)
-1 из Hello from branch1
+Hello from branch1 and branch2
 
 Contents
 --------

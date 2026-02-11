@@ -4,7 +4,7 @@ Comprehensive Python Cheatsheet
 </sup>
 
 ![Monty Python](web/image_888.jpeg)
-1 измен и 4 изменение
+2 изме нHello from branch2
 
 Contents
 --------
